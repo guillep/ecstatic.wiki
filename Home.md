@@ -1,5 +1,5 @@
 How to make the 'ecstatic-win' zipfile :  
-(words in italic bold depend on the Pharo version needed, currently 4.0)
+(words in italic bold depend on the Pharo version needed, currently **_4.0_**)
 - Download ecstatic git repository
 - Download the virtual machine (files.pharo.org/vm/pharo/win/stable.zip)
 - Download sources (files.pharo.org/sources/**_PharoV40_**.sources.zip)
